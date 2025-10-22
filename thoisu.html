@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+</head>
+
+<body style="background-color:#f8f9fa">
+  <style>
+    body {
+      min-height: 1100px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .custom-navbar {
+      background-color: #00bcd4;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    footer {
+      background: #00c8ff;
+      background: #00c8ff;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+
+      padding: 15px 0;
+    }
+
+    footer a {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #033150;
+      color: #00c8ff;
+      font-size: 18px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    footer a:hover {
+      background: #00c8ff;
+      color: #001a33;
+    }
+  </style>
+  <main>
+    <nav class="navbar navbar-expand-lg custom-navbar">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="./index.html">Muger Magazine</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="./index.html">Trang chủ</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="./thoisu.html">Thời sự</a></li>
+            <li class="nav-item"><a class="nav-link" href="./thethao.html">Thể thao</a></li>
+            <li class="nav-item"><a class="nav-link" href="./kinhte.html">Kinh tế</a></li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Tìm kiếm tin tức..." />
+            <button class="btn btn-outline-light" type="submit" style="color:red">
+              Tìm
+            </button>
+          </form>
+          <a href="./LOGIN.html" class="btn btn-outline-light d-flex align-items-center ms-4">
+            <i class="bi bi-person me-1"></i> Đăng nhập
+          </a>
+        </div>
+      </div>
+    </nav>
+    <div class="container mt-4">
+      <h2 class="mb-3">Thời sự</h2>
+      <div class="row g-5">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="https://photo-baomoi.bmcdn.me/w700_r1/2025_08_31_20_53134262/c588df9cffd5168b4fc4.jpg.avif"
+              alt="Muger" width="397" height="300" />
+            <div class="card-body">
+              <h5 class="card-title">
+                Thông điệp quan trọng từ chuyến công tác đầu tiên của Chủ tịch
+                nước Lương Cường đến Trung Quốc
+              </h5>
+
+              <a href="trinh4.html" class="btn btn-primary">Xem chi tiết</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img
+              src="https://cdn.tienphong.vn/images/8c8cbe2fb459012b246bbf18083f3569aa071e3b9b0bcb7fa02752734b443b3bb5dfc0f3a235d6ec8c9ffa02bd81429d/a80-sao-vang28.jpg"
+              alt="Muger" width="397" height="300" />
+            <div class="card-body">
+              <h5 class="card-title">
+                Gần 5.700 tỷ đồng quà Quốc khánh đã đến tay người dân
+              </h5>
+              <a href="trinh5.html" class="btn btn-primary">Xem chi tiết</a>
+            </div>
+          </div>
+        </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+  <footer class="py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5>Về Chúng Tôi</h5>
+          <p>Báo Điện Tử 24h - Cập nhật nhanh chóng, chính xác các tin tức trong nước và quốc tế.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Liên Hệ</h5>
+          <p>Email:mugermagazine@gmail.com</p>
+          <p>Hotline: 0984618755</p>
+          <p>Địa chỉ: Xóm 2 xã Vinh Phú tỉnh Nghệ An</p>
+        </div>
+        <div class="col-md-4 mb-3 d-flex flex-column align-items-center">
+          <div class="d-flex justify-content-center align-items-center gap-3 flex-wrap">
+            <button class="btn btn-sm text-white px-3 py-2">
+              <i class="bi bi-globe me-1"></i> EN
+            </button>
+            <a href="https://www.youtube.com/@nhatminhhoang4414"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.instagram.com/mugermattroitoasang/"><i class="bi bi-instagram"></i></a>
+            <a href="https://x.com/NhtMinhHon49084"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://www.facebook.com/hoang.nhat.minh.894764/?locale=vi_VN">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.threads.com/@mugermattroitoasang"><i class="bi bi-threads"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-light">
+      <div class="row">
+        <div class="col-12 text-center">
+          <p class="m-0">© Muger Magazine. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
